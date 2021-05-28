@@ -18,10 +18,12 @@ Como entendemos que en la primera vez que un usuario se topa con nuestro interfa
 
 
 **¡¡¡Bienvenido!!!**
-Para comenzar con la explicación del código es importante explicar primero que se organiza mediante proyectos constituidos por funciones suministradas por el usuario. Al ingresar se le mostrarán, dentro del menú principal, las opciones relacionadas con el acceso y creación de los proyectos. Una vez haya escogido o creado un proyecto será redirigido al menú secundario, en el cual, se le proveerán un conjunto de herramientas que le permitiran a analizar varios aspectos de la función.
+Para comenzar con la explicación del código es importante explicar primero que se organiza mediante proyectos constituidos por funciones suministradas por el usuario. Al ingresar se le mostrarán, dentro del menú principal, las opciones relacionadas con el acceso y creación de los proyectos. Una vez haya escogido o creado un proyecto será redirigido al menú secundario, en el cual, se le proveerán un conjunto de herramientas que le permitiran a analizar varios aspectos de la función. Las operaciones admitidas dentro para sus funciones son: +, -, *, ^, ln, sen, cos, tan, arcsen, accos, arctan. Ejemplo de función: x^x*e^x+(x*8)^2-9/ln(sen(x))
 											
 Información relevante para el correcto uso del software:					
 - No cree dos proyectos con el mismo nombre.							
 - No cree dos funciones con el mismo nombre.							
-- El número pi se indicará como p.								
-- El número pi y el número e no se pegan a las constantes o a la x para indicar el producto. Por	 ejemplo, para escribir la fórmula del perímetro del círculo no se escribe 2px, ni 2p*x, ni 2*px, sino 2*p*x.									
+- El número pi se indicará como p.	
+- El número e se indicará como e.							
+- El número pi y el número e no se pegan a las constantes o a la x para indicar el producto. Por ejemplo, para escribir la fórmula del perímetro del círculo no se escribe 2px, ni 2p*x, ni 2*px, sino 2*p*x.
+- Las funciones que se pueden invertir son las de la forma constante operación_unaria operación_unaria ... x. Ejemplo: -30ln(sen(cos(x))). 									
