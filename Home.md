@@ -6,6 +6,7 @@ El objetivo de nuestro trabajo era crear un programa que tuviese una utilidad in
 -  Poder resolver operaciones
 -  Poder calcular derivadas
 -  Realizar la gráfica de una función.
+
 Para cumplir estos objetivos, decidimos dividirnos en tres partes las diferentes labores que se tendrían que cumplir, para que una vez cada integrante de este equipo hubiese cumplido sus partes, tuviésemos el proyecto completo. Estas labores incluían tareas claves, como puede ser el interfaz, las matemáticas, y el desarrollo de graficas. Tras dos meses encajando todas las piezas del programa lentamente entre sí, podemos concluir que nuestra “Calculadora” ha conseguido cumplir con todos nuestros objetivos iniciales e incluso más.
 -  Puede resolver ecuaciones con logaritmos neperianos, cosenos, senos, arco tangentes etc. 
 -  Aportar información importante acerca de cualquier función
